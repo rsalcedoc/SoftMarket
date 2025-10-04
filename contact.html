@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | SoftMarket</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="banner">
+    <div class="logo">💻 SoftMarket</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="services.html">Servicios</a>
+      <a href="about.html">Acerca de Nosotros</a>
+      <a href="contact.html">Contacto</a>
+      <a href="login.html" id="login-link">Iniciar Sesión</a>
+      <a href="register.html" id="register-link">Registrarse</a>
+      <a href="#" id="logout-link" style="display:none;">Cerrar Sesión</a>
+    </nav>
+  </header>
+  <script type="module" src="js/session.js"></script>
+
+  <section class="contact">
+    <h1>Contáctanos</h1>
+    <p>¿Tienes dudas, sugerencias o deseas publicar tu software en SoftMarket? Escríbenos.</p>
+
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Tu nombre completo" required>
+      <input type="email" id="email" placeholder="Tu correo electrónico" required>
+      <textarea id="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <button type="submit" class="btn">Enviar mensaje</button>
+    </form>
+
+    <div id="contact-response"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 SoftMarket - Innovando el futuro del software</p>
+  </footer>
+
+  <script>
+    // Simulación simple del envío de formulario
+    const form = document.getElementById("contact-form");
+    const response = document.getElementById("contact-response");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      response.textContent = "✅ Gracias por contactarnos. Te responderemos pronto.";
+      form.reset();
+    });
+  </script>
+</body>
+</html>

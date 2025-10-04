@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil de Usuario | SoftMarket</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/perfil.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">💻 SoftMarket</div>
+    <nav>
+      <a href="dashboard.html">Inicio</a>
+      <a href="mis-productos.html">Mis Productos</a>
+      <a href="vender.html">Vender</a>
+      <a href="perfil.html" class="active">Perfil</a>
+    </nav>
+    <button id="logout-btn">Cerrar Sesión</button>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="perfil-container">
+    <section class="perfil-card">
+      <!-- Imagen de perfil -->
+      <div class="perfil-foto">
+        <img id="profile-img" src="./assets/img/default-user.png" alt="Foto de perfil">
+        <label for="upload-photo" class="upload-btn">Cambiar foto</label>
+        <input type="file" id="upload-photo" accept="image/*" hidden>
+      </div>
+
+      <!-- Información de usuario -->
+      <div class="perfil-info">
+        <h1 id="user-name">Cargando...</h1>
+        <p id="user-email"></p>
+        <textarea id="user-description" placeholder="Agrega una descripción sobre ti..."></textarea>
+        <button id="save-profile" class="btn-guardar">💾 Guardar cambios</button>
+      </div>
+    </section>
+
+    <section class="perfil-extra">
+      <h2>📦 Actividad reciente</h2>
+      <ul id="user-activity">
+        <li>Sin actividad reciente.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SoftMarket - Tu comunidad de software</p>
+  </footer>
+
+  <script type="module" src="js/perfil.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/login.js" defer></script>
+</head>
+<body>
+  <!-- Banner con navegación -->
+  <header class="banner">
+    <div class="logo">💻 SoftMarket</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="services.html">Servicios</a>
+      <a href="about.html">Acerca de Nosotros</a>
+      <a href="contact.html">Contacto</a>
+      <a href="login.html" id="login-link">Iniciar Sesión</a>
+      <a href="register.html" id="register-link">Registrarse</a>
+      <a href="#" id="logout-link" style="display:none;">Cerrar Sesión</a>
+    </nav>
+  </header>
+  <script type="module" src="js/login.js" defer></script>
+
+
+  <!-- Formulario de Login -->
+  <section class="form-container">
+    <h2>Iniciar Sesión</h2>
+    <form id="formLogin">
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="login-message"></p>
+    
+  </section>
+</body>
+</html>

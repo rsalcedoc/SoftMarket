@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registrarse | Mi Proyecto</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Script principal del registro -->
+  <script type="module" src="js/register.js" defer></script>
+</head>
+<body>
+  <!-- ====== ENCABEZADO ====== -->
+  <header class="banner">
+    <div class="logo">💻 SoftMarket</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="services.html">Servicios</a>
+      <a href="about.html">Acerca de Nosotros</a>
+      <a href="contact.html">Contacto</a>
+      <a href="login.html" id="login-link">Iniciar Sesión</a>
+      <a href="register.html" id="register-link">Registrarse</a>
+      <a href="#" id="logout-link" style="display:none;">Cerrar Sesión</a>
+    </nav>
+  </header>
+
+  <!-- ====== FORMULARIO DE REGISTRO ====== -->
+  <section class="form-container">
+    <h2>Crear Cuenta</h2>
+
+    <form id="register-form" class="register-form">
+      <input 
+        type="email" 
+        id="email" 
+        placeholder="Correo electrónico" 
+        required 
+        autocomplete="email"
+      />
+      <input 
+        type="password" 
+        id="password" 
+        placeholder="Contraseña" 
+        required 
+        autocomplete="new-password"
+      />
+      <button type="submit">Registrarse</button>
+    </form>
+
+    <p id="register-message"></p>
+
+    <p class="form-footer">
+      ¿Ya tienes una cuenta? <a href="login.html">Inicia sesión aquí</a>.
+    </p>
+  </section>
+
+  <!-- ====== SESIÓN ====== -->
+  <script type="module" src="js/session.js"></script>
+</body>
+</html>

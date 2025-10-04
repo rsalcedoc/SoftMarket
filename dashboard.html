@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Usuario</title>
+  <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">💻 SoftMarket</div>
+    <nav>
+      <a href="./dashboard.html" id="linkInicio">Inicio</a>
+      <a href="misproductos.html" id="linkProductos">Mis Productos</a>
+      <a href="vender.html" id="linkVender">Vender</a>
+      <a href="perfil.html" id="linkPerfil">Perfil</a>
+    </nav>
+    <button id="logoutBtn">Cerrar Sesión</button>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <section class="welcome">
+      <h1>Bienvenido, <span id="userName">Usuario</span> 🎉</h1>
+      <p>Explora, vende y compra software fácilmente.</p>
+    </section>
+
+    <!-- ACCESOS RÁPIDOS -->
+    <section class="quick-access">
+      <div class="card">
+        <h3>🛒 Comprar Software</h3>
+        <p>Explora el catálogo de aplicaciones disponibles.</p>
+        <button id="btnInicio">Ver más</button>
+      </div>
+      <div class="card">
+        <h3>💼 Vender Software</h3>
+        <p>Publica tus productos y llega a más usuarios.</p>
+        <button id="btnVender">Publicar</button>
+      </div>
+      <div class="card">
+        <h3>📦 Mis Productos</h3>
+        <p>Administra el software que has adquirido o publicado.</p>
+        <button id="btnProductos">Gestionar</button>
+      </div>
+      <div class="card">
+        <h3>👤 Perfil</h3>
+        <p>Edita tu información personal y configuraciones.</p>
+        <button id="btnPerfil">Editar</button>
+      </div>
+    </section>
+
+    <!-- DESTACADOS -->
+    <section class="featured">
+      <h2>🔥 Software Destacado</h2>
+      <div class="featured-list">
+        <div class="featured-item">
+          <h4>Antivirus Pro</h4>
+          <p>Seguridad completa para tu PC</p>
+          <button>Comprar</button>
+        </div>
+        <div class="featured-item">
+          <h4>Editor de Video Plus</h4>
+          <p>Edición profesional en pocos clics</p>
+          <button>Comprar</button>
+        </div>
+        <div class="featured-item">
+          <h4>Gestor de Proyectos</h4>
+          <p>Organiza tus tareas y tu equipo</p>
+          <button>Comprar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 SoftMarket - Tu tienda de software confiable</p>
+  </footer>
+
+  <script src="./js/dashboard.js"></script>
+</body>
+</html>
